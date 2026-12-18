@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azeem-ush-Shan Khatm-e-Bukhari Shareef | Jamia Islamia Anwar-ul-Uloom, Multan</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Amiri (Arabic), Playfair Display (Headings), Poppins (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldRoyal: {
+                            DEFAULT: '#064e3b',
+                            dark: '#042f2e',
+                            light: '#065f46'
+                        },
+                        gold: {
+                            DEFAULT: '#d4af37',
+                            light: '#f3e5ab',
+                            dark: '#aa820a'
+                        },
+                        cream: {
+                            DEFAULT: '#fdfbf7',
+                            soft: '#f8f4e8'
+                        }
+                    },
+                    fontFamily: {
+                        arabic: ['Amiri', 'serif'],
+                        urdu: ['Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'serif'],
+                        display: ['Playfair Display', 'serif'],
+                        sans: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        /* Islamic Geometric Pattern Overlay */
+        .islamic-hero-bg {
+            background-color: #042f2e;
+            background-image:
+                radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 80% 80%, rgba(6, 95, 70, 0.45) 0%, transparent 50%),
+                url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .islamic-cream-bg {
+            background-color: #fdfbf7;
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23064e3b' fill-opacity='0.03'%3E%3Cpath d='M50 50c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10c0 5.523-4.477 10-10 10s-10-4.477-10-10 4.477-10 10-10zM10 10c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10c0 5.523-4.477 10-10 10S0 25.523 0 20s4.477-10 10-10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Ornamental Royal Gold Frame */
+        .gold-frame {
+            position: relative;
+            border: 1.5px solid rgba(212, 175, 55, 0.5);
+        }
+        .gold-frame::before {
+            content: '';
+            position: absolute;
+            inset: 8px;
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            border-radius: inherit;
+            pointer-events: none;
+        }
+
+        /* Gold Gradient Shimmer Text */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #aa820a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.25; }
+            50% { transform: translateY(-12px) rotate(8deg); opacity: 0.55; }
+        }
+        .animate-float {
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+
+        /* Proper RTL Urdu Typography */
+        html[dir="rtl"] body {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+            line-height: 2.2;
+        }
+        html[dir="rtl"] h1,
+        html[dir="rtl"] h2,
+        html[dir="rtl"] h3,
+        html[dir="rtl"] h4,
+        html[dir="rtl"] .font-display {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+            line-height: 2.3;
+        }
+        html[dir="rtl"] .font-sans {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif;
+        }
+        /* Compact UI elements use Noto Naskh Arabic so text never clips or cramps */
+        html[dir="rtl"] button,
+        html[dir="rtl"] a,
+        html[dir="rtl"] input,
+        html[dir="rtl"] select,
+        html[dir="rtl"] textarea,
+        html[dir="rtl"] label,
+        html[dir="rtl"] nav,
+        html[dir="rtl"] .modal-ui,
+        html[dir="rtl"] [data-i18n="heroBadge"],
+        html[dir="rtl"] [data-i18n="welcomeBadge"],
+        html[dir="rtl"] [data-i18n="countdownHeading"],
+        html[dir="rtl"] [data-i18n="cdDays"],
+        html[dir="rtl"] [data-i18n="cdHours"],
+        html[dir="rtl"] [data-i18n="cdMinutes"],
+        html[dir="rtl"] [data-i18n="cdSeconds"],
+        html[dir="rtl"] [data-i18n="inviteEyebrow"],
+        html[dir="rtl"] [data-i18n="venueEyebrow"],
+        html[dir="rtl"] [data-i18n="rsvpEyebrow"],
+        html[dir="rtl"] [data-i18n="adBadge"],
+        html[dir="rtl"] [data-i18n="dashBadge"],
+        html[dir="rtl"] #toast {
+            font-family: 'Noto Naskh Arabic', 'Noto Nastaliq Urdu', serif;
+            line-height: 1.75;
+        }
+        html[dir="rtl"] button,
+        html[dir="rtl"] [data-i18n="heroBadge"],
+        html[dir="rtl"] [data-i18n="welcomeBadge"],
+        html[dir="rtl"] [data-i18n="adBadge"] {
+            padding-top: 0.55rem;
+            padding-bottom: 0.55rem;
+        }
+        html[dir="rtl"] .ltr-num,
+        html[dir="rtl"] #cd-days,
+        html[dir="rtl"] #cd-hours,
+        html[dir="rtl"] #cd-minutes,
+        html[dir="rtl"] #cd-seconds {
+            direction: ltr;
+            unicode-bidi: embed;
+            font-variant-numeric: tabular-nums;
+            font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+        }
+        html[dir="rtl"] .text-left {
+            text-align: right;
+        }
+        html[dir="rtl"] .tracking-widest,
+        html[dir="rtl"] .tracking-wider,
+        html[dir="rtl"] .tracking-wide,
+        html[dir="rtl"] [class*="tracking-["] {
+            letter-spacing: 0 !important;
+        }
+    </style>
+</head>
+<body class="islamic-cream-bg text-gray-800 font-sans antialiased overflow-x-hidden selection:bg-gold/30 selection:text-emeraldRoyal-dark">
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="sticky top-0 z-40 bg-emeraldRoyal-dark/95 backdrop-blur-md border-b border-gold/25 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+            <a href="#" class="flex items-center gap-2 text-gold-light hover:text-gold transition">
+                <i class="fa-solid fa-star-and-crescent text-gold text-base sm:text-lg"></i>
+                <span data-i18n="navBrand" class="font-display font-semibold text-sm sm:text-base tracking-wide truncate">Anwar-ul-Uloom</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-6 text-xs uppercase tracking-widest text-cream/85 font-medium">
+                <a href="#invitation" data-i18n="navInvite" class="hover:text-gold transition">Dawat Nama</a>
+                <a href="#venue" data-i18n="navVenue" class="hover:text-gold transition">Venue</a>
+                <a href="#rsvp" data-i18n="navRsvp" class="hover:text-gold transition">RSVP</a>
+            </div>
+
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <button type="button" id="langToggleBtn" aria-label="Toggle Urdu / English"
+                        class="flex items-center gap-1.5 bg-gold hover:bg-gold-dark text-emeraldRoyal-dark text-xs font-bold px-3 py-1.5 rounded-full shadow transition">
+                    <i class="fa-solid fa-language text-sm"></i>
+                    <span id="langToggleLabel">اردو / EN</span>
+                </button>
+                <button type="button" id="openHostLoginBtn" class="flex items-center gap-1.5 bg-gold/15 hover:bg-gold/25 text-gold-light text-xs font-medium px-3 py-1.5 rounded-full border border-gold/40 transition shadow">
+                    <i class="fa-solid fa-lock text-[11px] text-gold"></i>
+                    <span data-i18n="navHostLogin">Host Login</span>
+                </button>
+                <button type="button" id="navShareBtn" class="flex items-center gap-1.5 bg-emeraldRoyal-light hover:bg-green-700 text-white text-xs font-medium px-3 py-1.5 rounded-full border border-gold/30 transition shadow">
+                    <i class="fa-brands fa-whatsapp text-green-300 text-sm"></i>
+                    <span data-i18n="navShare" class="hidden sm:inline">Share</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO HEADER & SALAT-O-SALAM -->
+    <header class="relative islamic-hero-bg text-cream pt-10 pb-24 sm:pt-14 sm:pb-28 px-4 overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-10 left-4 sm:left-14 text-gold/20 animate-float pointer-events-none">
+            <i class="fa-solid fa-moon text-4xl sm:text-6xl"></i>
+        </div>
+        <div class="absolute bottom-14 right-4 sm:right-14 text-gold/20 animate-float pointer-events-none" style="animation-delay: 2s;">
+            <i class="fa-solid fa-star-and-crescent text-5xl sm:text-7xl"></i>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto text-center gold-frame rounded-3xl px-6 py-10 sm:p-14 bg-emeraldRoyal/45 backdrop-blur-sm shadow-2xl">
+            
+            <!-- Salat-o-Salam Calligraphy -->
+            <div class="mb-6">
+                <p class="font-arabic text-2xl sm:text-4xl md:text-5xl text-gold-light leading-relaxed drop-shadow-md" dir="rtl">
+                    الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا رَسُولَ اللَّهِ ﷺ
+                </p>
+                <p class="text-xs sm:text-sm text-gold-light/85 italic tracking-wide mt-2">
+                    As-Salatu Was-Salamu 'Alayka Ya Rasool Allah
+                </p>
+            </div>
+
+            <!-- 2. Personalized Guest Welcome Banner (Royal Gold Bordered) -->
+            <div id="guestWelcomeBanner" class="hidden mb-7 max-w-xl mx-auto bg-gradient-to-r from-gold/15 via-gold/25 to-gold/15 border-2 border-gold rounded-2xl px-5 py-4 shadow-xl transition-all duration-300">
+                <p class="text-[10px] sm:text-xs uppercase tracking-[0.25em] text-gold-light font-semibold mb-1">
+                    <i class="fa-solid fa-crown text-gold mr-1"></i> <span data-i18n="welcomeBadge">Khasoosi Dawat</span>
+                </p>
+                <p id="guestWelcomeText" class="font-display text-lg sm:text-2xl font-bold text-white">
+                    Khush Aamdeed, Mohtaram Guest
+                </p>
+            </div>
+
+            <!-- Decorative Divider -->
+            <div class="flex items-center justify-center gap-3 mb-6">
+                <span class="h-[1px] w-12 sm:w-20 bg-gradient-to-r from-transparent to-gold/80"></span>
+                <i class="fa-solid fa-book-quran text-gold text-sm"></i>
+                <span class="h-[1px] w-12 sm:w-20 bg-gradient-to-l from-transparent to-gold/80"></span>
+            </div>
+
+            <!-- Event Badge -->
+            <div class="inline-flex items-center gap-2 bg-gold/10 border border-gold/40 text-gold-light text-[11px] sm:text-xs uppercase tracking-[0.2em] px-4 py-1.5 rounded-full mb-5 font-medium">
+                <i class="fa-solid fa-mosque"></i>
+                <span data-i18n="heroBadge">Salana Mubarak Taqreeb</span>
+            </div>
+
+            <!-- Main Event Title -->
+            <h1 data-i18n-html="heroTitle" class="font-display text-3xl sm:text-5xl md:text-6xl font-bold text-gold-gradient leading-tight tracking-tight mb-4">
+                Azeem-ush-Shan<br>Khatm-e-Bukhari Shareef
+            </h1>
+
+            <!-- Venue Name -->
+            <p data-i18n="venueName" class="font-display text-lg sm:text-2xl text-white font-semibold tracking-wide mb-7">
+                Jamia Islamia Anwar-ul-Uloom, Multan
+            </p>
+
+            <!-- Date & Time Info Pill -->
+            <div class="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-6 bg-emeraldRoyal-dark/85 border border-gold/45 rounded-2xl px-6 py-4 shadow-inner mb-8">
+                <div class="flex items-center gap-2.5 text-left">
+                    <div class="w-9 h-9 rounded-full bg-gold/15 border border-gold/40 flex items-center justify-center text-gold shrink-0">
+                        <i class="fa-regular fa-calendar-check"></i>
+                    </div>
+                    <div>
+                        <p data-i18n="dateLabel" class="text-[10px] uppercase tracking-widest text-gold-light/80">Date</p>
+                        <p data-i18n="dateValue" class="text-sm sm:text-base font-semibold text-white">Sunday, 27 December 2026</p>
+                    </div>
+                </div>
+                <div class="hidden sm:block h-8 w-[1px] bg-gold/30"></div>
+                <div class="flex items-center gap-2.5 text-left">
+                    <div class="w-9 h-9 rounded-full bg-gold/15 border border-gold/40 flex items-center justify-center text-gold shrink-0">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <div>
+                        <p data-i18n="timeLabel" class="text-[10px] uppercase tracking-widest text-gold-light/80">Time</p>
+                        <p data-i18n="timeValue" class="text-sm sm:text-base font-semibold text-white">10:00 AM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Action Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                <a href="#rsvp" class="bg-gold hover:bg-gold-dark text-emeraldRoyal-dark font-semibold px-6 py-3 rounded-xl shadow-lg transition transform hover:-translate-y-0.5 flex items-center gap-2 text-sm sm:text-base">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span data-i18n="btnConfirmAttendance">Confirm Attendance</span>
+                </a>
+                <button type="button" id="heroCalendarBtn" class="bg-emeraldRoyal/90 hover:bg-emeraldRoyal-light border border-gold/50 text-gold-light font-medium px-6 py-3 rounded-xl shadow transition flex items-center gap-2 text-sm sm:text-base">
+                    <i class="fa-regular fa-calendar-plus"></i>
+                    <span data-i18n="btnAddCalendar">Add to Calendar</span>
+                </button>
+                <a href="https://www.google.com/maps/search/?api=1&query=Jamia+Islamia+Anwar+ul+Uloom+Multan" target="_blank" rel="noopener noreferrer" class="bg-emeraldRoyal/90 hover:bg-emeraldRoyal-light border border-gold/50 text-gold-light font-medium px-6 py-3 rounded-xl shadow transition flex items-center gap-2 text-sm sm:text-base">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span data-i18n="btnGoogleMaps">Google Maps</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. LIVE COUNTDOWN TIMER -->
+    <section class="relative -mt-12 z-10 max-w-4xl mx-auto px-4">
+        <div class="bg-cream border border-gold/45 rounded-2xl shadow-2xl p-6 sm:p-8 text-center">
+            <p data-i18n="countdownHeading" class="text-xs uppercase tracking-[0.25em] text-emeraldRoyal font-semibold mb-4">
+                Countdown to the Blessed Gathering
+            </p>
+            <div id="countdownGrid" class="grid grid-cols-4 gap-2 sm:gap-5 max-w-xl mx-auto">
+                <div class="bg-emeraldRoyal-dark text-gold-light rounded-xl p-3 sm:p-4 border border-gold/35 shadow-inner">
+                    <span id="cd-days" class="block font-display text-2xl sm:text-4xl font-bold text-white">00</span>
+                    <span data-i18n="cdDays" class="text-[10px] sm:text-xs uppercase tracking-wider text-gold-light/85">Days</span>
+                </div>
+                <div class="bg-emeraldRoyal-dark text-gold-light rounded-xl p-3 sm:p-4 border border-gold/35 shadow-inner">
+                    <span id="cd-hours" class="block font-display text-2xl sm:text-4xl font-bold text-white">00</span>
+                    <span data-i18n="cdHours" class="text-[10px] sm:text-xs uppercase tracking-wider text-gold-light/85">Hours</span>
+                </div>
+                <div class="bg-emeraldRoyal-dark text-gold-light rounded-xl p-3 sm:p-4 border border-gold/35 shadow-inner">
+                    <span id="cd-minutes" class="block font-display text-2xl sm:text-4xl font-bold text-white">00</span>
+                    <span data-i18n="cdMinutes" class="text-[10px] sm:text-xs uppercase tracking-wider text-gold-light/85">Minutes</span>
+                </div>
+                <div class="bg-emeraldRoyal-dark text-gold-light rounded-xl p-3 sm:p-4 border border-gold/35 shadow-inner">
+                    <span id="cd-seconds" class="block font-display text-2xl sm:text-4xl font-bold text-white">00</span>
+                    <span data-i18n="cdSeconds" class="text-[10px] sm:text-xs uppercase tracking-wider text-gold-light/85">Seconds</span>
+                </div>
+            </div>
+            <p id="countdownMessage" data-i18n="cdStarted" class="hidden mt-4 font-display text-lg sm:text-2xl font-bold text-emeraldRoyal">
+                Mubarak! Mehfil Shuru Ho Chuki Hai
+            </p>
+        </div>
+    </section>
+
+    <!-- INVITATION MESSAGE SECTION -->
+    <section id="invitation" class="max-w-4xl mx-auto px-4 py-16 sm:py-20">
+        <div class="text-center mb-10">
+            <span data-i18n="inviteEyebrow" class="text-gold-dark text-xs uppercase tracking-[0.25em] font-semibold">Pur-Khuloos Dawat</span>
+            <h2 data-i18n="inviteTitle" class="font-display text-3xl sm:text-4xl font-bold text-emeraldRoyal-dark mt-1">Invitation Message</h2>
+            <div class="flex items-center justify-center gap-3 mt-3">
+                <span class="h-[1px] w-10 bg-gold"></span>
+                <i class="fa-solid fa-diamond text-gold text-[10px]"></i>
+                <span class="h-[1px] w-10 bg-gold"></span>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-gold/35 shadow-lg p-7 sm:p-12 text-center space-y-5 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-gold/5 rounded-bl-full pointer-events-none"></div>
+            <div class="absolute bottom-0 left-0 w-24 h-24 bg-emeraldRoyal/5 rounded-tr-full pointer-events-none"></div>
+
+            <p data-i18n="inviteSalam" class="font-display text-lg sm:text-xl text-emeraldRoyal-dark font-semibold">
+                Assalam-o-Alaikum wa Rahmatullahi wa Barakatuh
+            </p>
+            <p data-i18n-html="inviteP1" class="text-gray-700 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+                With the immense grace and blessings of Allah Almighty, <strong>Jamia Islamia Anwar-ul-Uloom, Multan</strong> cordially invites you, your family, Ulama-e-Kiram, and friends to attend the grand annual gathering of <strong>Azeem-ush-Shan Khatm-e-Bukhari Shareef</strong> on <strong>Sunday, 27 December 2026 at 10:00 AM</strong>.
+            </p>
+            <p data-i18n="inviteP2" class="text-gray-700 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
+                Please grace this spiritually uplifting mehfil with your presence, earn the blessings of Ilm-e-Nabawi (ﷺ), and join us in special prayers for peace, guidance, and prosperity.
+            </p>
+            <p data-i18n="inviteSign" class="font-display italic text-emeraldRoyal font-semibold text-base sm:text-lg pt-3">
+                — Management &amp; Teachers, Jamia Islamia Anwar-ul-Uloom, Multan
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. VENUE & RSVP SECTION -->
+    <section class="max-w-5xl mx-auto px-4 pb-16 sm:pb-20">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Venue Card -->
+            <div id="venue" class="bg-white rounded-3xl border border-gold/35 shadow-lg p-7 sm:p-9 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-emeraldRoyal-dark text-gold flex items-center justify-center text-xl mb-5 shadow">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <span data-i18n="venueEyebrow" class="text-gold-dark text-xs uppercase tracking-[0.2em] font-semibold">Muqam / Venue</span>
+                    <h2 data-i18n="venueName" class="font-display text-2xl sm:text-3xl font-bold text-emeraldRoyal-dark mt-1 mb-3">
+                        Jamia Islamia Anwar-ul-Uloom, Multan
+                    </h2>
+                    <p data-i18n-html="venueDesc" class="text-gray-600 text-sm leading-relaxed mb-6">
+                        Multan, Punjab, Pakistan.<br>
+                        Sunday, 27 December 2026 &bull; 10:00 AM PKT.<br>
+                        Dedicated parking and comfortable seating arrangements are available for all guests.
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <a href="https://www.google.com/maps/search/?api=1&query=Jamia+Islamia+Anwar+ul+Uloom+Multan" target="_blank" rel="noopener noreferrer"
+                       class="w-full bg-emeraldRoyal-dark hover:bg-emeraldRoyal text-gold-light font-semibold py-3.5 px-5 rounded-xl flex items-center justify-center gap-2 transition shadow-md text-sm sm:text-base">
+                        <i class="fa-solid fa-diamond-turn-right"></i>
+                        <span data-i18n="btnOpenMaps">Open in Google Maps</span>
+                    </a>
+                    <button type="button" id="venueCalendarBtn"
+                            class="w-full bg-cream-soft hover:bg-gold/15 text-emeraldRoyal-dark border border-gold/45 font-medium py-3 px-5 rounded-xl flex items-center justify-center gap-2 transition text-sm">
+                        <i class="fa-regular fa-calendar-plus text-gold-dark"></i>
+                        <span data-i18n="btnAddCalendarIcs">Add to Calendar (.ics)</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- RSVP Card -->
+            <div id="rsvp" class="bg-white rounded-3xl border border-gold/35 shadow-lg p-7 sm:p-9">
+                <div class="w-12 h-12 rounded-2xl bg-gold/20 text-emeraldRoyal-dark border border-gold/45 flex items-center justify-center text-xl mb-5">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                </div>
+                <span data-i18n="rsvpEyebrow" class="text-gold-dark text-xs uppercase tracking-[0.2em] font-semibold">Confirmation</span>
+                <h2 data-i18n="rsvpTitle" class="font-display text-2xl sm:text-3xl font-bold text-emeraldRoyal-dark mt-1 mb-2">
+                    RSVP / Hazri Confirm Karein
+                </h2>
+                <p data-i18n="rsvpSubtitle" class="text-gray-600 text-xs sm:text-sm mb-6">
+                    Kindly confirm your attendance to help us make the best arrangements for you.
+                </p>
+
+                <form id="rsvpForm" class="space-y-4">
+                    <div>
+                        <label for="rsvpGuestName" data-i18n="rsvpNameLabel" class="block text-xs font-semibold text-emeraldRoyal-dark uppercase tracking-wider mb-1">Guest Name *</label>
+                        <input type="text" id="rsvpGuestName" required placeholder="e.g. Muhammad Ahmad" data-i18n-placeholder="rsvpNamePlaceholder"
+                               class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none text-sm bg-cream/60 transition">
+                    </div>
+
+                    <div>
+                        <label for="rsvpGuestCount" data-i18n="rsvpCountLabel" class="block text-xs font-semibold text-emeraldRoyal-dark uppercase tracking-wider mb-1">Number of Guests *</label>
+                        <select id="rsvpGuestCount"
+                                class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none text-sm bg-cream/60 transition">
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6+ Guests</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="rsvpGuestMessage" data-i18n="rsvpMsgLabel" class="block text-xs font-semibold text-emeraldRoyal-dark uppercase tracking-wider mb-1">Optional Message / Dua</label>
+                        <textarea id="rsvpGuestMessage" rows="2" placeholder="Write a message or dua..." data-i18n-placeholder="rsvpMsgPlaceholder"
+                                  class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none text-sm bg-cream/60 transition resize-none"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-gold hover:bg-gold-dark text-emeraldRoyal-dark font-bold py-3.5 px-5 rounded-xl shadow-md hover:shadow-lg transition flex items-center justify-center gap-2 text-sm sm:text-base">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span data-i18n="btnSubmitRsvp">Submit RSVP</span>
+                    </button>
+                </form>
+
+                <div id="rsvpSuccessBox" class="hidden mt-5 bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-xl p-4 text-center">
+                    <i class="fa-solid fa-circle-check text-emerald-600 text-2xl mb-1"></i>
+                    <p id="rsvpSuccessText" data-i18n="rsvpSaved" class="font-semibold text-sm">JazakAllah Khair! Your RSVP has been saved.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER & ADVERTISING BANNER -->
+    <footer class="islamic-hero-bg text-cream/85 border-t border-gold/35 py-12 px-4 text-center">
+        <div class="max-w-4xl mx-auto space-y-6">
+            <div class="space-y-1.5">
+                <i class="fa-solid fa-star-and-crescent text-gold text-2xl"></i>
+                <p data-i18n="venueName" class="font-display text-xl text-gold-light font-semibold">Jamia Islamia Anwar-ul-Uloom, Multan</p>
+                <p class="font-arabic text-xl text-cream/90" dir="rtl">رَبِّ زِدْنِي عِلْمًا</p>
+            </div>
+
+            <!-- Digital Dawat Advertising Card -->
+            <div class="max-w-lg mx-auto bg-emeraldRoyal/75 backdrop-blur-sm border-2 border-gold/50 rounded-3xl p-6 sm:p-7 shadow-2xl">
+                <div class="inline-flex items-center gap-1.5 bg-gold/15 border border-gold/35 text-gold-light text-[10px] uppercase tracking-[0.2em] px-3 py-1 rounded-full mb-3 font-semibold">
+                    <i class="fa-solid fa-wand-magic-sparkles text-gold"></i>
+                    <span data-i18n="adBadge">Crafted With Excellence</span>
+                </div>
+                <h3 data-i18n="adBrand" class="font-display text-2xl sm:text-3xl font-bold text-gold-gradient">Digital Dawat</h3>
+                <p data-i18n-html="adDev" class="text-sm text-cream/95 mt-1.5">
+                    Developer: <strong class="text-white">Muhammad Hakim</strong>
+                </p>
+                <p class="text-xs sm:text-sm text-gold-light font-medium mt-1">
+                    <i class="fa-solid fa-phone text-gold mr-1"></i> <span class="ltr-num" dir="ltr">0327-7655240</span>
+                </p>
+                <p data-i18n="adDesc" class="text-xs text-cream/75 mt-3">
+                    Need a beautiful digital invitation website for your wedding, mehfil, or religious event? Contact us directly on WhatsApp!
+                </p>
+                <button type="button" id="digitalDawatOrderBtn" class="mt-5 inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-semibold text-xs sm:text-sm px-6 py-3 rounded-xl shadow-lg transition w-full sm:w-auto">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span data-i18n="adOrderBtn">Order on WhatsApp (0327-7655240)</span>
+                </button>
+            </div>
+
+            <p data-i18n="copyright" class="text-xs text-cream/55 pt-2">
+                &copy; 2026 Jamia Islamia Anwar-ul-Uloom, Multan. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- 5A. HOST LOGIN MODAL -->
+    <div id="hostLoginModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div class="bg-cream rounded-3xl border border-gold/50 shadow-2xl max-w-md w-full p-6 sm:p-8 relative">
+            <button type="button" id="closeHostLoginBtn" aria-label="Close login modal" class="absolute top-4 right-4 text-gray-400 hover:text-emeraldRoyal-dark p-1 transition">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            <div class="text-center mb-6">
+                <div class="w-12 h-12 rounded-2xl bg-emeraldRoyal-dark text-gold flex items-center justify-center text-xl mx-auto mb-3 shadow">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 data-i18n="loginTitle" class="font-display text-2xl font-bold text-emeraldRoyal-dark">Host Admin Login</h3>
+                <p data-i18n="loginSubtitle" class="text-xs text-gray-600 mt-1">Enter your password to unlock the Personal URL Generator and RSVP Dashboard.</p>
+            </div>
+            <form id="hostLoginForm" class="space-y-4">
+                <div>
+                    <label for="hostPasswordInput" data-i18n="loginPassLabel" class="block text-xs font-semibold text-emeraldRoyal-dark uppercase tracking-wider mb-1">Password</label>
+                    <div class="relative">
+                        <input type="password" id="hostPasswordInput" required autocomplete="off" placeholder="Enter host password" data-i18n-placeholder="loginPassPlaceholder"
+                               class="w-full px-4 py-3 pr-11 rounded-xl border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none text-sm bg-white">
+                        <button type="button" id="togglePasswordBtn" aria-label="Show or hide password"
+                                class="absolute inset-y-0 right-0 px-3.5 flex items-center text-gray-400 hover:text-emeraldRoyal-dark transition">
+                            <i id="togglePasswordIcon" class="fa-regular fa-eye text-sm"></i>
+                        </button>
+                    </div>
+                    <p id="hostLoginError" data-i18n="loginError" class="hidden text-xs text-red-600 font-medium mt-1.5">
+                        Incorrect password. Please try again.
+                    </p>
+                </div>
+                <button type="submit" class="w-full bg-emeraldRoyal-dark hover:bg-emeraldRoyal text-gold-light font-semibold py-3 rounded-xl shadow transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-right-to-bracket"></i>
+                    <span data-i18n="btnLogin">Login</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 5B. HOST DASHBOARD MODAL -->
+    <div id="hostDashboardModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-cream rounded-3xl border border-gold/50 shadow-2xl max-w-2xl w-full p-6 sm:p-8 relative my-8 max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between border-b border-gold/30 pb-4 mb-6">
+                <div>
+                    <span data-i18n="dashBadge" class="text-[10px] uppercase tracking-[0.2em] text-gold-dark font-semibold">Protected Area</span>
+                    <h3 data-i18n="dashTitle" class="font-display text-2xl font-bold text-emeraldRoyal-dark">Host Dashboard</h3>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button type="button" id="hostLogoutBtn" data-i18n="btnLogout" class="text-xs bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 px-3 py-1.5 rounded-lg font-medium transition">
+                        Logout
+                    </button>
+                    <button type="button" id="closeHostDashboardBtn" aria-label="Close dashboard" class="text-gray-500 hover:text-emeraldRoyal-dark p-1">
+                        <i class="fa-solid fa-xmark text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Personal URL Generator -->
+            <div class="bg-white rounded-2xl border border-gold/35 p-5 mb-6 shadow-sm">
+                <h4 class="font-display text-lg font-bold text-emeraldRoyal-dark mb-1">
+                    <i class="fa-solid fa-link text-gold mr-1.5"></i> <span data-i18n="genTitle">Personal URL Generator</span>
+                </h4>
+                <p data-i18n="genSubtitle" class="text-xs text-gray-600 mb-4">Enter a guest name to create a personalized invitation link.</p>
+
+                <div class="flex flex-col sm:flex-row gap-2.5">
+                    <input type="text" id="genGuestNameInput" placeholder="e.g. Maulana Tariq Sahab" data-i18n-placeholder="genPlaceholder"
+                           class="flex-1 px-4 py-2.5 rounded-xl border border-gray-300 focus:border-gold focus:ring-2 focus:ring-gold/30 outline-none text-sm">
+                    <button type="button" id="generateLinkBtn" data-i18n="btnGenerateLink" class="bg-gold hover:bg-gold-dark text-emeraldRoyal-dark font-semibold px-5 py-2.5 rounded-xl text-sm shadow transition whitespace-nowrap">
+                        Generate Link
+                    </button>
+                </div>
+
+                <div id="generatedLinkContainer" class="hidden mt-4 p-4 bg-emerald-50 border border-emerald-200 rounded-xl space-y-3">
+                    <p id="generatedLinkDisplay" class="text-xs text-emerald-950 font-mono break-all bg-white p-2.5 rounded-lg border border-emerald-100" dir="ltr"></p>
+                    <div class="flex flex-wrap gap-2">
+                        <button type="button" id="copyGeneratedLinkBtn" class="bg-emeraldRoyal-dark hover:bg-emeraldRoyal text-gold-light text-xs font-medium px-4 py-2 rounded-lg flex items-center gap-1.5 transition">
+                            <i class="fa-regular fa-copy"></i> <span data-i18n="btnCopyLink">Copy Link</span>
+                        </button>
+                        <button type="button" id="shareGeneratedLinkBtn" class="bg-green-600 hover:bg-green-700 text-white text-xs font-medium px-4 py-2 rounded-lg flex items-center gap-1.5 transition">
+                            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="btnShareWa">Share on WhatsApp</span>
+                        </button>
+                        <button type="button" id="previewGeneratedLinkBtn" class="bg-gold/25 hover:bg-gold/40 text-emeraldRoyal-dark border border-gold/50 text-xs font-semibold px-4 py-2 rounded-lg flex items-center gap-1.5 transition">
+                            <i class="fa-regular fa-eye"></i> <span data-i18n="btnPreviewLink">Preview This Link</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RSVP List -->
+            <div class="bg-white rounded-2xl border border-gold/35 p-5 shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <div>
+                        <h4 class="font-display text-lg font-bold text-emeraldRoyal-dark">
+                            <i class="fa-solid fa-users text-gold mr-1.5"></i> <span data-i18n="rsvpListTitle">Saved RSVPs</span>
+                        </h4>
+                        <p id="rsvpTotalSummary" class="text-xs text-gray-600">0 entries &bull; 0 total guests</p>
+                    </div>
+                    <button type="button" id="clearAllRsvpsBtn" data-i18n="btnClearAll" class="text-xs text-red-600 hover:text-red-800 bg-red-50 hover:bg-red-100 border border-red-200 px-3 py-1.5 rounded-lg font-medium transition">
+                        Clear All
+                    </button>
+                </div>
+                <div id="rsvpListContainer" class="space-y-2.5 max-h-64 overflow-y-auto pr-1"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] bg-emeraldRoyal-dark text-gold-light border border-gold/50 px-5 py-3 rounded-xl shadow-2xl text-xs sm:text-sm font-medium flex items-center gap-2 opacity-0 pointer-events-none transition-opacity duration-300">
+        <i class="fa-solid fa-circle-info text-gold"></i>
+        <span id="toastText">Notification</span>
+    </div>
+
+    <!-- COMPLETE, BUG-FREE JAVASCRIPT -->
+    <script>
+        // Complete translation dictionary for EN / Roman Urdu and Urdu (RTL)
+        const LANG_STORAGE_KEY = 'khatm_lang';
+        const TRANSLATIONS = {
+            en: {
+                navBrand: 'Anwar-ul-Uloom',
+                navInvite: 'Dawat Nama',
+                navVenue: 'Venue',
+                navRsvp: 'RSVP',
+                navHostLogin: 'Host Login',
+                navShare: 'Share',
+                welcomeBadge: 'Khasoosi Dawat',
+                welcomePrefix: 'Khush Aamdeed, Mohtaram ',
+                heroBadge: 'Salana Mubarak Taqreeb',
+                heroTitle: 'Azeem-ush-Shan<br>Khatm-e-Bukhari Shareef',
+                venueName: 'Jamia Islamia Anwar-ul-Uloom, Multan',
+                dateLabel: 'Date',
+                dateValue: 'Sunday, 27 December 2026',
+                timeLabel: 'Time',
+                timeValue: '10:00 AM',
+                btnConfirmAttendance: 'Confirm Attendance',
+                btnAddCalendar: 'Add to Calendar',
+                btnGoogleMaps: 'Google Maps',
+                countdownHeading: 'Countdown to the Blessed Gathering',
+                cdDays: 'Days',
+                cdHours: 'Hours',
+                cdMinutes: 'Minutes',
+                cdSeconds: 'Seconds',
+                cdStarted: 'Mubarak! Mehfil Shuru Ho Chuki Hai',
+                inviteEyebrow: 'Pur-Khuloos Dawat',
+                inviteTitle: 'Invitation Message',
+                inviteSalam: 'Assalam-o-Alaikum wa Rahmatullahi wa Barakatuh',
+                inviteP1: 'With the immense grace and blessings of Allah Almighty, <strong>Jamia Islamia Anwar-ul-Uloom, Multan</strong> cordially invites you, your family, Ulama-e-Kiram, and friends to attend the grand annual gathering of <strong>Azeem-ush-Shan Khatm-e-Bukhari Shareef</strong> on <strong>Sunday, 27 December 2026 at 10:00 AM</strong>.',
+                inviteP2: 'Please grace this spiritually uplifting mehfil with your presence, earn the blessings of Ilm-e-Nabawi (ﷺ), and join us in special prayers for peace, guidance, and prosperity.',
+                inviteSign: '— Management & Teachers, Jamia Islamia Anwar-ul-Uloom, Multan',
+                venueEyebrow: 'Muqam / Venue',
+                venueDesc: 'Multan, Punjab, Pakistan.<br>Sunday, 27 December 2026 &bull; 10:00 AM PKT.<br>Dedicated parking and comfortable seating arrangements are available for all guests.',
+                btnOpenMaps: 'Open in Google Maps',
+                btnAddCalendarIcs: 'Add to Calendar (.ics)',
+                rsvpEyebrow: 'Confirmation',
+                rsvpTitle: 'RSVP / Hazri Confirm Karein',
+                rsvpSubtitle: 'Kindly confirm your attendance to help us make the best arrangements for you.',
+                rsvpNameLabel: 'Guest Name *',
+                rsvpNamePlaceholder: 'e.g. Muhammad Ahmad',
+                rsvpCountLabel: 'Number of Guests *',
+                rsvpMsgLabel: 'Optional Message / Dua',
+                rsvpMsgPlaceholder: 'Write a message or dua...',
+                btnSubmitRsvp: 'Submit RSVP',
+                rsvpSaved: 'JazakAllah Khair! Your RSVP has been saved.',
+                adBadge: 'Crafted With Excellence',
+                adBrand: 'Digital Dawat',
+                adDev: 'Developer: <strong class="text-white">Muhammad Hakim</strong>',
+                adDesc: 'Need a beautiful digital invitation website for your wedding, mehfil, or religious event? Contact us directly on WhatsApp!',
+                adOrderBtn: 'Order on WhatsApp (0327-7655240)',
+                copyright: '© 2026 Jamia Islamia Anwar-ul-Uloom, Multan. All rights reserved.',
+                loginTitle: 'Host Admin Login',
+                loginSubtitle: 'Enter your password to unlock the Personal URL Generator and RSVP Dashboard.',
+                loginPassLabel: 'Password',
+                loginPassPlaceholder: 'Enter host password',
+                loginError: 'Incorrect password. Please try again.',
+                btnLogin: 'Login',
+                dashBadge: 'Protected Area',
+                dashTitle: 'Host Dashboard',
+                btnLogout: 'Logout',
+                genTitle: 'Personal URL Generator',
+                genSubtitle: 'Enter a guest name to create a personalized invitation link.',
+                genPlaceholder: 'e.g. Maulana Tariq Sahab',
+                btnGenerateLink: 'Generate Link',
+                btnCopyLink: 'Copy Link',
+                btnShareWa: 'Share on WhatsApp',
+                btnPreviewLink: 'Preview This Link',
+                rsvpListTitle: 'Saved RSVPs',
+                btnClearAll: 'Clear All'
+            },
+            ur: {
+                navBrand: 'انوار العلوم',
+                navInvite: 'دعوت نامہ',
+                navVenue: 'مقام',
+                navRsvp: 'حاضری',
+                navHostLogin: 'میزبان لاگ ان',
+                navShare: 'شیئر کریں',
+                welcomeBadge: 'خصوصی دعوت',
+                welcomePrefix: 'خوش آمدید، محترم ',
+                heroBadge: 'سالانہ بابرکت تقریب',
+                heroTitle: 'عظیم الشان<br>ختمِ بخاری شریف',
+                venueName: 'جامعہ اسلامیہ انوار العلوم، ملتان',
+                dateLabel: 'تاریخ',
+                dateValue: 'اتوار، 27 دسمبر 2026ء',
+                timeLabel: 'وقت',
+                timeValue: 'صبح 10:00 بجے',
+                btnConfirmAttendance: 'حاضری کی تصدیق کریں',
+                btnAddCalendar: 'کیلنڈر میں شامل کریں',
+                btnGoogleMaps: 'گوگل میپس',
+                countdownHeading: 'بابرکت محفل میں باقی وقت',
+                cdDays: 'دن',
+                cdHours: 'گھنٹے',
+                cdMinutes: 'منٹ',
+                cdSeconds: 'سیکنڈ',
+                cdStarted: 'مبارک ہو! محفل شروع ہو چکی ہے',
+                inviteEyebrow: 'پُرخلوص دعوت',
+                inviteTitle: 'دعوت نامہ',
+                inviteSalam: 'السلام علیکم ورحمۃ اللہ وبرکاتہ',
+                inviteP1: 'اللہ تعالیٰ کے فضل و کرم سے <strong>جامعہ اسلامیہ انوار العلوم، ملتان</strong> آپ کو، آپ کے اہلِ خانہ، علمائے کرام اور احباب کو سالانہ بابرکت تقریب <strong>عظیم الشان ختمِ بخاری شریف</strong> میں شرکت کی پُرخلوص دعوت دیتا ہے جو <strong>اتوار، 27 دسمبر 2026ء صبح 10:00 بجے</strong> منعقد ہوگی۔',
+                inviteP2: 'براہِ کرم اس روح پرور محفل میں تشریف لا کر علمِ نبوی ﷺ کی برکات سمیٹیں اور ملک و ملت کی سلامتی اور ترقی کے لیے خصوصی دعاؤں میں شریک ہوں۔',
+                inviteSign: '— انتظامیہ و اساتذہ، جامعہ اسلامیہ انوار العلوم، ملتان',
+                venueEyebrow: 'مقامِ انعقاد',
+                venueDesc: 'ملتان، پنجاب، پاکستان۔<br>اتوار، 27 دسمبر 2026ء &bull; صبح 10:00 بجے۔<br>تمام مہمانوں کے لیے پارکنگ اور بہترین نشستوں کا معقول انتظام موجود ہے۔',
+                btnOpenMaps: 'گوگل میپس میں کھولیں',
+                btnAddCalendarIcs: 'کیلنڈر میں محفوظ کریں (.ics)',
+                rsvpEyebrow: 'تصدیقِ حاضری',
+                rsvpTitle: 'اپنی حاضری کی تصدیق کریں',
+                rsvpSubtitle: 'بہترین انتظامات کے لیے براہِ کرم اپنی شرکت کی اطلاع ضرور دیں۔',
+                rsvpNameLabel: 'مہمان کا نام *',
+                rsvpNamePlaceholder: 'مثلاً محمد احمد',
+                rsvpCountLabel: 'مہمانوں کی تعداد *',
+                rsvpMsgLabel: 'پیغام یا دعا (اختیاری)',
+                rsvpMsgPlaceholder: 'اپنا پیغام یا دعا لکھیں...',
+                btnSubmitRsvp: 'تصدیق جمع کروائیں',
+                rsvpSaved: 'جزاک اللہ خیر! آپ کی حاضری محفوظ کر لی گئی ہے۔',
+                adBadge: 'خوبصورت ڈیجیٹل ڈیزائن',
+                adBrand: 'ڈیجیٹل دعوت',
+                adDev: 'ڈویلپر: <strong class="text-white">محمد حاکم</strong>',
+                adDesc: 'کیا آپ اپنی شادی، محفل یا دینی تقریب کے لیے خوبصورت ڈیجیٹل دعوت نامہ ویب سائٹ بنوانا چاہتے ہیں؟ ہم سے واٹس ایپ پر رابطہ کریں!',
+                adOrderBtn: 'واٹس ایپ پر آرڈر کریں (0327-7655240)',
+                copyright: '© 2026 جامعہ اسلامیہ انوار العلوم، ملتان۔ جملہ حقوق محفوظ ہیں۔',
+                loginTitle: 'میزبان ایڈمن لاگ ان',
+                loginSubtitle: 'ذاتی لنک جنریٹر اور مہمانوں کی فہرست دیکھنے کے لیے پاس ورڈ درج کریں۔',
+                loginPassLabel: 'پاس ورڈ',
+                loginPassPlaceholder: 'میزبان پاس ورڈ درج کریں',
+                loginError: 'غلط پاس ورڈ۔ براہِ کرم دوبارہ کوشش کریں۔',
+                btnLogin: 'لاگ ان',
+                dashBadge: 'محفوظ حصہ',
+                dashTitle: 'میزبان ڈیش بورڈ',
+                btnLogout: 'لاگ آؤٹ',
+                genTitle: 'ذاتی لنک جنریٹر',
+                genSubtitle: 'مہمان کا نام لکھ کر ان کا خصوصی دعوت نامہ لنک بنائیں۔',
+                genPlaceholder: 'مثلاً مولانا طارق صاحب',
+                btnGenerateLink: 'لنک بنائیں',
+                btnCopyLink: 'لنک کاپی کریں',
+                btnShareWa: 'واٹس ایپ پر شیئر کریں',
+                btnPreviewLink: 'اس لنک کا جائزہ لیں',
+                rsvpListTitle: 'محفوظ شدہ حاضری',
+                btnClearAll: 'سب صاف کریں'
+            }
+        };
+
+        let activeLang = 'en';
+        let activeGuestName = '';
+
+        // Global helper to display personalized guest welcome banner immediately
+        window.applyGuestBanner = function (name) {
+            const banner = document.getElementById('guestWelcomeBanner');
+            const textEl = document.getElementById('guestWelcomeText');
+            const rsvpNameInput = document.getElementById('rsvpGuestName');
+            if (!banner || !textEl) return;
+
+            const cleanName = String(name || '').trim();
+            if (cleanName) {
+                activeGuestName = cleanName;
+                const prefix = (TRANSLATIONS[activeLang] && TRANSLATIONS[activeLang].welcomePrefix) || 'Khush Aamdeed, Mohtaram ';
+                textEl.textContent = prefix + cleanName;
+                banner.classList.remove('hidden');
+                if (rsvpNameInput && !rsvpNameInput.value) {
+                    rsvpNameInput.value = cleanName;
+                }
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const HOST_PASSWORD = 'anwar2026';
+            const RSVP_STORAGE_KEY = 'khatm_rsvps';
+            const TARGET_TIMESTAMP = new Date('2026-12-27T10:00:00+05:00').getTime();
+
+            let toastTimer = null;
+            let currentGeneratedUrl = '';
+            let currentGeneratedGuest = '';
+
+            // --- Language Switcher (EN / Urdu RTL) ---
+            function applyLanguage(lang) {
+                activeLang = (lang === 'ur') ? 'ur' : 'en';
+                const dict = TRANSLATIONS[activeLang];
+                document.documentElement.setAttribute('lang', activeLang);
+                document.documentElement.setAttribute('dir', activeLang === 'ur' ? 'rtl' : 'ltr');
+
+                document.querySelectorAll('[data-i18n]').forEach(function (el) {
+                    const key = el.getAttribute('data-i18n');
+                    if (dict[key] !== undefined) {
+                        el.textContent = dict[key];
+                    }
+                });
+
+                document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+                    const key = el.getAttribute('data-i18n-html');
+                    if (dict[key] !== undefined) {
+                        el.innerHTML = dict[key];
+                    }
+                });
+
+                document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+                    const key = el.getAttribute('data-i18n-placeholder');
+                    if (dict[key] !== undefined) {
+                        el.setAttribute('placeholder', dict[key]);
+                    }
+                });
+
+                const toggleLabel = document.getElementById('langToggleLabel');
+                if (toggleLabel) {
+                    toggleLabel.textContent = activeLang === 'ur' ? 'English / اردو' : 'اردو / EN';
+                }
+
+                if (activeGuestName) {
+                    const textEl = document.getElementById('guestWelcomeText');
+                    if (textEl) textEl.textContent = dict.welcomePrefix + activeGuestName;
+                }
+
+                try {
+                    localStorage.setItem(LANG_STORAGE_KEY, activeLang);
+                } catch (e) {
+                    // Ignore storage error
+                }
+            }
+
+            try {
+                const savedLang = localStorage.getItem(LANG_STORAGE_KEY);
+                if (savedLang === 'ur' || savedLang === 'en') {
+                    applyLanguage(savedLang);
+                }
+            } catch (e) {
+                // Default to 'en'
+            }
+
+            const langToggleBtn = document.getElementById('langToggleBtn');
+            if (langToggleBtn) {
+                langToggleBtn.addEventListener('click', function () {
+                    applyLanguage(activeLang === 'ur' ? 'en' : 'ur');
+                });
+            }
+
+            // --- Utility: Toast Notification (never uses alert) ---
+            function showToast(message) {
+                const toast = document.getElementById('toast');
+                const toastText = document.getElementById('toastText');
+                if (!toast || !toastText) return;
+                toastText.textContent = message;
+                toast.classList.remove('opacity-0', 'pointer-events-none');
+                toast.classList.add('opacity-100');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () {
+                    toast.classList.remove('opacity-100');
+                    toast.classList.add('opacity-0', 'pointer-events-none');
+                }, 3000);
+            }
+
+            // --- Utility: Safe Copy to Clipboard with Textarea Fallback ---
+            function copyTextSafely(text, successMessage) {
+                function fallbackCopy() {
+                    const ta = document.createElement('textarea');
+                    ta.value = text;
+                    ta.setAttribute('readonly', '');
+                    ta.style.position = 'fixed';
+                    ta.style.top = '-9999px';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    try {
+                        document.execCommand('copy');
+                        showToast(successMessage);
+                    } catch (e) {
+                        showToast('Could not copy automatically. Please copy manually.');
+                    }
+                    document.body.removeChild(ta);
+                }
+
+                if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+                    navigator.clipboard.writeText(text).then(function () {
+                        showToast(successMessage);
+                    }).catch(fallbackCopy);
+                } else {
+                    fallbackCopy();
+                }
+            }
+
+            // --- 1. Parse Personalized Guest Name from ?guest= or #guest= ---
+            function getGuestFromUrl() {
+                let raw = null;
+                try {
+                    const params = new URLSearchParams(window.location.search);
+                    raw = params.get('guest');
+                } catch (e) {
+                    raw = null;
+                }
+
+                if (!raw && window.location.hash) {
+                    const match = window.location.hash.match(/[#&?]guest=([^&]*)/i);
+                    if (match && match[1]) {
+                        raw = match[1];
+                    }
+                }
+
+                if (!raw) return '';
+                try {
+                    return decodeURIComponent(raw.replace(/\+/g, ' ')).trim();
+                } catch (e) {
+                    return raw.replace(/\+/g, ' ').trim();
+                }
+            }
+
+            const initialGuest = getGuestFromUrl();
+            if (initialGuest) {
+                window.applyGuestBanner(initialGuest);
+            }
+
+            // --- 2. Live Countdown Timer (Runs immediately & every 1000ms) ---
+            function updateCountdown() {
+                const daysEl = document.getElementById('cd-days');
+                const hoursEl = document.getElementById('cd-hours');
+                const minutesEl = document.getElementById('cd-minutes');
+                const secondsEl = document.getElementById('cd-seconds');
+                const msgEl = document.getElementById('countdownMessage');
+                if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+                const now = Date.now();
+                const diff = TARGET_TIMESTAMP - now;
+
+                if (diff <= 0) {
+                    daysEl.textContent = '00';
+                    hoursEl.textContent = '00';
+                    minutesEl.textContent = '00';
+                    secondsEl.textContent = '00';
+                    if (msgEl) msgEl.classList.remove('hidden');
+                    return;
+                }
+
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+                daysEl.textContent = String(days).padStart(2, '0');
+                hoursEl.textContent = String(hours).padStart(2, '0');
+                minutesEl.textContent = String(minutes).padStart(2, '0');
+                secondsEl.textContent = String(seconds).padStart(2, '0');
+            }
+
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // --- 3. Add to Calendar (.ics download) ---
+            function downloadCalendarFile() {
+                const icsLines = [
+                    'BEGIN:VCALENDAR',
+                    'VERSION:2.0',
+                    'PRODID:-//Jamia Islamia Anwar-ul-Uloom Multan//Khatm-e-Bukhari//EN',
+                    'BEGIN:VEVENT',
+                    'DTSTART:20261227T050000Z',
+                    'DTEND:20261227T083000Z',
+                    'SUMMARY:Azeem-ush-Shan Khatm-e-Bukhari Shareef',
+                    'DESCRIPTION:Salana Khatm-e-Bukhari Shareef at Jamia Islamia Anwar-ul-Uloom, Multan.',
+                    'LOCATION:Jamia Islamia Anwar-ul-Uloom, Multan, Pakistan',
+                    'END:VEVENT',
+                    'END:VCALENDAR'
+                ].join('\r\n');
+
+                const blob = new Blob([icsLines], { type: 'text/calendar;charset=utf-8' });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.setAttribute('download', 'Khatm-e-Bukhari-Multan-2026.ics');
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+                showToast('Calendar event downloaded!');
+            }
+
+            document.getElementById('heroCalendarBtn').addEventListener('click', downloadCalendarFile);
+            document.getElementById('venueCalendarBtn').addEventListener('click', downloadCalendarFile);
+
+            // --- 4. General WhatsApp Share ---
+            document.getElementById('navShareBtn').addEventListener('click', function () {
+                const base = ['https://', 'wa.me/'].join('');
+                const text = 'Assalam-o-Alaikum!\n\nYou are cordially invited to *Azeem-ush-Shan Khatm-e-Bukhari Shareef* at *Jamia Islamia Anwar-ul-Uloom, Multan* on *Sunday, 27 December 2026 at 10:00 AM*.';
+                window.open(base + '?text=' + encodeURIComponent(text), '_blank', 'noopener,noreferrer');
+            });
+
+            // --- 5. RSVP Storage & Rendering ---
+            function loadRsvps() {
+                try {
+                    const data = localStorage.getItem(RSVP_STORAGE_KEY);
+                    const parsed = data ? JSON.parse(data) : [];
+                    return Array.isArray(parsed) ? parsed : [];
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            function saveRsvps(list) {
+                try {
+                    localStorage.setItem(RSVP_STORAGE_KEY, JSON.stringify(list));
+                } catch (e) {
+                    // Storage unavailable or full
+                }
+            }
+
+            function escapeHtml(str) {
+                return String(str).replace(/[&<>"']/g, function (ch) {
+                    return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[ch];
+                });
+            }
+
+            function renderRsvpList() {
+                const container = document.getElementById('rsvpListContainer');
+                const summary = document.getElementById('rsvpTotalSummary');
+                if (!container || !summary) return;
+
+                const list = loadRsvps();
+                const totalGuests = list.reduce(function (sum, item) {
+                    return sum + (parseInt(item.count, 10) || 1);
+                }, 0);
+
+                summary.textContent = list.length + ' entries \u2022 ' + totalGuests + ' total guests';
+
+                if (list.length === 0) {
+                    container.innerHTML = '<p class="text-xs text-gray-500 text-center py-6">No RSVPs submitted yet.</p>';
+                    return;
+                }
+
+                container.innerHTML = list.map(function (item) {
+                    return (
+                        '<div class="flex items-start justify-between gap-3 bg-cream/70 border border-gold/25 rounded-xl p-3 text-left">' +
+                            '<div class="min-w-0">' +
+                                '<p class="font-semibold text-sm text-emeraldRoyal-dark truncate">' + escapeHtml(item.name) + '</p>' +
+                                '<p class="text-xs text-gray-600">' + escapeHtml(item.count) + ' Guest(s) &bull; ' + escapeHtml(item.date) + '</p>' +
+                                (item.message ? '<p class="text-xs text-emeraldRoyal mt-1 italic">"' + escapeHtml(item.message) + '"</p>' : '') +
+                            '</div>' +
+                            '<button type="button" data-delete-id="' + item.id + '" class="delete-rsvp-btn text-red-500 hover:text-red-700 hover:bg-red-50 p-2 rounded-lg transition shrink-0" title="Delete">' +
+                                '<i class="fa-regular fa-trash-can text-sm"></i>' +
+                            '</button>' +
+                        '</div>'
+                    );
+                }).join('');
+
+                container.querySelectorAll('.delete-rsvp-btn').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        const id = Number(btn.getAttribute('data-delete-id'));
+                        const updated = loadRsvps().filter(function (entry) { return entry.id !== id; });
+                        saveRsvps(updated);
+                        renderRsvpList();
+                        showToast('RSVP deleted.');
+                    });
+                });
+            }
+
+            document.getElementById('rsvpForm').addEventListener('submit', function (event) {
+                event.preventDefault();
+                const nameInput = document.getElementById('rsvpGuestName');
+                const countInput = document.getElementById('rsvpGuestCount');
+                const msgInput = document.getElementById('rsvpGuestMessage');
+
+                const name = nameInput.value.trim();
+                const count = countInput.value;
+                const message = msgInput.value.trim();
+                if (!name) return;
+
+                const list = loadRsvps();
+                list.unshift({
+                    id: Date.now(),
+                    name: name,
+                    count: count,
+                    message: message,
+                    date: new Date().toLocaleDateString()
+                });
+                saveRsvps(list);
+
+                const successBox = document.getElementById('rsvpSuccessBox');
+                const successText = document.getElementById('rsvpSuccessText');
+                successText.textContent = 'JazakAllah Khair, ' + name + '! Your attendance (' + count + ' Guest' + (count === '1' ? '' : 's') + ') is confirmed.';
+                successBox.classList.remove('hidden');
+
+                event.target.reset();
+                renderRsvpList();
+                showToast('RSVP confirmed! JazakAllah Khair.');
+            });
+
+            // --- 6. Host Login & Protected Dashboard ---
+            const loginModal = document.getElementById('hostLoginModal');
+            const dashboardModal = document.getElementById('hostDashboardModal');
+            const passwordInput = document.getElementById('hostPasswordInput');
+            const loginError = document.getElementById('hostLoginError');
+            const toggleIcon = document.getElementById('togglePasswordIcon');
+
+            function openLoginModal() {
+                loginError.classList.add('hidden');
+                passwordInput.value = '';
+                passwordInput.type = 'password';
+                toggleIcon.className = 'fa-regular fa-eye text-sm';
+                loginModal.classList.remove('hidden');
+                loginModal.classList.add('flex');
+                setTimeout(function () { passwordInput.focus(); }, 60);
+            }
+
+            function closeLoginModal() {
+                loginModal.classList.add('hidden');
+                loginModal.classList.remove('flex');
+            }
+
+            function openDashboardModal() {
+                renderRsvpList();
+                dashboardModal.classList.remove('hidden');
+                dashboardModal.classList.add('flex');
+            }
+
+            function closeDashboardModal() {
+                dashboardModal.classList.add('hidden');
+                dashboardModal.classList.remove('flex');
+            }
+
+            document.getElementById('openHostLoginBtn').addEventListener('click', openLoginModal);
+            document.getElementById('closeHostLoginBtn').addEventListener('click', closeLoginModal);
+            document.getElementById('closeHostDashboardBtn').addEventListener('click', closeDashboardModal);
+            document.getElementById('hostLogoutBtn').addEventListener('click', function () {
+                closeDashboardModal();
+                showToast('Logged out successfully.');
+            });
+
+            document.getElementById('togglePasswordBtn').addEventListener('click', function () {
+                if (passwordInput.type === 'password') {
+                    passwordInput.type = 'text';
+                    toggleIcon.className = 'fa-regular fa-eye-slash text-sm';
+                } else {
+                    passwordInput.type = 'password';
+                    toggleIcon.className = 'fa-regular fa-eye text-sm';
+                }
+            });
+
+            document.getElementById('hostLoginForm').addEventListener('submit', function (event) {
+                event.preventDefault();
+                const entered = (passwordInput.value || '').trim();
+                if (entered === HOST_PASSWORD) {
+                    loginError.classList.add('hidden');
+                    closeLoginModal();
+                    openDashboardModal();
+                } else {
+                    loginError.classList.remove('hidden');
+                }
+            });
+
+            document.getElementById('clearAllRsvpsBtn').addEventListener('click', function () {
+                saveRsvps([]);
+                renderRsvpList();
+                showToast('All RSVPs cleared.');
+            });
+
+            // --- 7. Personal URL Generator ---
+            document.getElementById('generateLinkBtn').addEventListener('click', function () {
+                const name = document.getElementById('genGuestNameInput').value.trim();
+                if (!name) {
+                    showToast('Please enter a guest name first.');
+                    return;
+                }
+
+                let baseUrl = '';
+                try {
+                    if (window.location.origin && window.location.origin !== 'null') {
+                        baseUrl = window.location.origin + window.location.pathname;
+                    } else {
+                        baseUrl = window.location.href.split('?')[0].split('#')[0];
+                    }
+                } catch (e) {
+                    baseUrl = window.location.href.split('?')[0].split('#')[0];
+                }
+
+                currentGeneratedGuest = name;
+                currentGeneratedUrl = baseUrl + '?guest=' + encodeURIComponent(name);
+
+                document.getElementById('generatedLinkDisplay').textContent = currentGeneratedUrl;
+                document.getElementById('generatedLinkContainer').classList.remove('hidden');
+                showToast('Personal link generated!');
+            });
+
+            document.getElementById('copyGeneratedLinkBtn').addEventListener('click', function () {
+                if (!currentGeneratedUrl) return;
+                copyTextSafely(currentGeneratedUrl, 'Personal link copied!');
+            });
+
+            document.getElementById('shareGeneratedLinkBtn').addEventListener('click', function () {
+                if (!currentGeneratedUrl) return;
+                const base = ['https://', 'wa.me/'].join('');
+                const msg =
+                    'Assalam-o-Alaikum Mohtaram ' + currentGeneratedGuest + '!\n\n' +
+                    'Aap ko *Azeem-ush-Shan Khatm-e-Bukhari Shareef* (Jamia Islamia Anwar-ul-Uloom, Multan - Sunday, 27 December 2026 at 10:00 AM) mein shirkat ki pur-khuloos dawat di jati hai.\n\n' +
+                    'Apna khasoosi dawat nama dekhne ke liye is link par click karein:\n' +
+                    currentGeneratedUrl;
+                window.open(base + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+            });
+
+            document.getElementById('previewGeneratedLinkBtn').addEventListener('click', function () {
+                const name = currentGeneratedGuest || document.getElementById('genGuestNameInput').value.trim();
+                if (!name) {
+                    showToast('Please enter a guest name first.');
+                    return;
+                }
+                window.applyGuestBanner(name);
+                closeDashboardModal();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                showToast('Previewing link for: ' + name);
+            });
+
+            // --- 8. Digital Dawat Direct WhatsApp Link ---
+            document.getElementById('digitalDawatOrderBtn').addEventListener('click', function () {
+                const waBase = ['https://', 'wa.me/', '923277655240'].join('');
+                const msg = 'Assalam-o-Alaikum Muhammad Hakim (Digital Dawat)! Mujhe apni taqreeb ke liye Digital Invitation Website banwani hai. Baraye mehrbani details aur charges bata dein.';
+                window.open(waBase + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+            });
+        });
+    </script>
+</body>
+</html>
